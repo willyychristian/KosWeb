@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Type Kamar | KosManage</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="nav">
+  <h2>KosManage</h2>
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="fitur.html">Fitur</a>
+    <a class="active" href="kamar.html">Type Kamar</a>
+    <a href="kontak.html">Kontak</a>
+  </nav>
+</header>
+
+<section class="page">
+<h1 class="animated-title">KAMAR KOS TERSEDIA</h1>
+
+<div class="tabs">
+  <button class="tab active" onclick="showType('t1',this)">Type 1<br>500rb–900rb</button>
+  <button class="tab" onclick="showType('t2',this)">Type 2<br>1jt–2jt</button>
+  <button class="tab" onclick="showType('t3',this)">Type 3<br>3jt–4jt</button>
+</div>
+
+<div class="rooms active" id="t1">
+  <!-- A1–A10 -->
+  <div class="room-card"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2"><h3>A1</h3><div class="harga"></div><ul><li>WiFi</li><li>Kasur</li><li>Lemari</li><li>Parkir</li><li>Dekat kampus</li></ul></div>
+  <div class="room-card"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"><h3>A2</h3><div class="harga"></div><ul><li>WiFi</li><li>Meja</li><li>Bersih</li><li>Aman</li><li>Tenang</li></ul></div>
+  <div class="room-card"><img src="https://images.unsplash.com/photo-1554995207-c18c203602cb"><h3>A3</h3><div class="harga"></div><ul><li>Kasur</li><li>WiFi</li><li>Parkir</li><li>Bersih</li><li>Nyaman</li></ul></div>
+  <div class="room-card"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2"><h3>A4</h3><div class="harga"></div><ul><li>Dekat warung</li><li>WiFi</li><li>Kasur</li><li>Lemari</li><li>Hemat</li></ul></div>
+</div>
+
+<div class="rooms" id="t2">
+  <!-- B1–B10 -->
+  <div class="room-card premium"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c"><h3>B1</h3><div class="harga"></div><ul><li>AC</li><li>KM dalam</li><li>WiFi</li><li>CCTV</li><li>Parkir</li></ul></div>
+  <div class="room-card premium"><img src="https://images.unsplash.com/photo-1554995207-c18c203602cb"><h3>B2</h3><div class="harga"></div><ul><li>AC</li><li>WiFi</li><li>Mesin cuci</li><li>Lemari</li><li>Aman</li></ul></div>
+  <div class="room-card premium"><img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c"><h3>B3</h3><div class="harga"></div><ul><li>AC</li><li>Meja Belajar</li><li>Kulkas</li><li>TV</li><li>Prkir luas</li></ul></div>
+  <div class="room-card premium"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2"><h3>B4</h3><div class="harga"></div><ul><li>AC</li><li>TV</li><li>Wifi</li><li>Kulkas</li><li>Aman</li></ul></div>
+</div>
+
+<div class="rooms" id="t3">
+  <!-- C1–C10 -->
+  <div class="room-card premium"><img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed"><h3>C1</h3><div class="harga"></div><ul><li>Smart TV</li><li>Dapur</li><li>AC</li><li>Cleaning</li><li>Parkir mobil</li></ul></div>
+  <div class="room-card premium"><img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c"><h3>C2</h3><div class="harga"></div><ul><li>Suite</li><li>WiFi cepat</li><li>Mesin Cuci</li><li>Smart Tv</li><li>Privat</li></ul></div>
+  <div class="room-card premium"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"><h3>C3</h3><div class="harga"></div><ul><li>Suite</li><li>WiFi cepat</li><li>Smart TV</li><li>Dapur</li><li>AC</li></ul></div>
+  <div class="room-card premium"><img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed"><h3>C4</h3><div class="harga"></div><ul><li>Suite</li><li>WiFi cepat</li><li>Dapur</li><li>AC</li><li>Parkir mobil</li></ul></div>
+</div>
+
+</section>
+
+<footer class="footer">© 2026 KosManage</footer>
+</body>
+</html>

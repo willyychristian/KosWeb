@@ -1,0 +1,72 @@
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial;background:#020617;color:white}
+
+.nav{display:flex;justify-content:space-between;align-items:center;padding:12px 40px;background:#020617ee;position:sticky;top:0}
+.nav h2{font-size:20px}
+.nav a{color:white;margin-left:18px;text-decoration:none;font-size:14px}
+.nav a.active{color:#38bdf8}
+
+/* Hamburger */
+.hamburger{display:none;flex-direction:column;gap:6px;cursor:pointer}
+.hamburger span{width:26px;height:3px;background:white;border-radius:4px}
+
+.hero{height:80vh;background-size:cover}
+.overlay{text-align:center;background:rgba(0,0,0,.6);padding:100px}
+
+.hero-btn{margin-top:25px;display:flex;justify-content:center;gap:15px}
+
+.btn-primary,.btn-secondary{
+  width:200px;height:52px;
+  display:flex;align-items:center;justify-content:center;
+  border-radius:30px;font-weight:600;text-decoration:none
+}
+.btn-primary{background:#38bdf8;color:#020617}
+.btn-secondary{border:2px solid #38bdf8;color:#38bdf8}
+
+.animated-title{text-align:center;font-size:42px;animation:pulseFade 3s infinite}
+@keyframes pulseFade{0%{opacity:.4}50%{opacity:1}100%{opacity:.4}}
+
+.stats{display:flex;justify-content:center;gap:80px;padding:80px;background:#0f172a}
+.stat-box{text-align:center}
+.stat-box h2{font-size:48px;color:#38bdf8}
+
+.investor{padding:80px 20px;text-align:center;background:linear-gradient(135deg,#020617,#0f172a)}
+.investor-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px;margin-top:40px}
+.invest-card{text-align:center;background:#020617;padding:32px;border-radius:22px}
+
+.page{padding:80px}
+
+.tabs{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.tab{padding:10px 20px;border-radius:20px}
+.tab.active{background:#38bdf8;color:#020617}
+
+.rooms{display:none;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px}
+.rooms.active{display:grid}
+
+.room-card{background:#0f172a;border-radius:15px;overflow:hidden;transition:.3s}
+.room-card:hover{transform:translateY(-10px);box-shadow:0 20px 40px rgba(56,189,248,.4)}
+.room-card img{width:100%;height:160px;object-fit:cover}
+.room-card h3{margin:14px 20px 4px}
+.room-card ul{padding:0 20px 22px;line-height:1.6}
+.harga{margin:0 20px;color:#38bdf8;font-weight:bold}
+
+.features-footer{display:flex;justify-content:center;gap:20px;flex-wrap:wrap}
+.feature-box{background:#0f172a;padding:30px;border-radius:20px;width:180px;text-align:center}
+
+.contact-form{max-width:420px;margin:40px auto;text-align:center}
+.contact-form input,.contact-form textarea{width:100%;padding:12px;border-radius:10px;margin-bottom:14px;border:none}
+.contact-form button{width:100%;height:46px;border-radius:25px;background:#38bdf8;border:none}
+
+.contact-badges{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+.badge{min-width:220px;background:#0f172a;padding:12px 24px;border-radius:30px;text-align:center}
+
+.footer{text-align:center;padding:40px;color:#94a3b8}
+
+/* Responsive */
+@media(max-width:768px){
+  .hamburger{display:flex}
+  .nav{flex-wrap:wrap}
+  .nav nav{display:none;width:100%;flex-direction:column}
+  .nav nav.show{display:flex}
+  .stats{flex-direction:column}
+}
